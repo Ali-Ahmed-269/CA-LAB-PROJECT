@@ -1,0 +1,25 @@
+; Listing of programs/p3.asm (Group 18, K = E)
+; Address  Machine code  Source
+  00        0180         LD R1, 128
+  01        F281         LDI R2, 129
+  02        F307         LDI R3, 7
+  03        F401         LDI R4, 1
+  04        2520         loop: LDX R5, R2
+  05        7510         CMP R5, R1
+  06        B00C         JN update
+  07        5240         next: ADD R2, R4
+  08        6340         SUB R3, R4
+  09        A004         JNZ loop
+  10        11FB         ST R1, 251
+  11        E000         HLT
+  12        4150         update: MOV R1, R5
+  13        8007         JMP next
+; DATA placed in memory before the program runs
+;   memory[128] = 16
+;   memory[129] = 73
+;   memory[130] = 25
+;   memory[131] = 9
+;   memory[132] = 89
+;   memory[133] = 60
+;   memory[134] = 25
+;   memory[135] = 7

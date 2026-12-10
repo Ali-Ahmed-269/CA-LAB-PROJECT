@@ -1,0 +1,13 @@
+; Listing of programs/p1.asm (Group 18, K = E)
+; Address  Machine code  Source
+  00        0180         LD R1, 128
+  01        0281         LD R2, 129
+  02        4310         MOV R3, R1
+  03        5320         ADD R3, R2
+  04        13C8         ST R3, 200
+  05        6120         SUB R1, R2
+  06        11C9         ST R1, 201
+  07        E000         HLT
+; DATA placed in memory before the program runs
+;   memory[128] = 16
+;   memory[129] = 73

@@ -1,0 +1,10 @@
+; Listing of programs/p2_opt.asm (Group 18, K = E)
+; Address  Machine code  Source
+  00        F100         LDI R1, 0
+  01        F309         LDI R3, 9
+  02        5130         loop: ADD R1, R3
+  03        D300         DEC R3
+  04        A002         JNZ loop
+  05        5110         ADD R1, R1
+  06        11FA         ST R1, 250
+  07        E000         HLT

@@ -1,0 +1,9 @@
+; Listing of programs/xor_demo.asm (Group 18, K = E)
+; Address  Machine code  Source
+  00        F10C         LDI R1, 12
+  01        F20A         LDI R2, 10
+  02        F305         LDI R3, 5
+  03        C120         XOR R1, R2
+  04        C330         XOR R3, R3
+  05        11FC         ST R1, 252
+  06        E000         HLT
